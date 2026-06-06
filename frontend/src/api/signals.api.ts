@@ -1,8 +1,15 @@
 import { api } from "./client";
 import { CampusSignal, CreateSignalRequest } from "../types/signal.types";
 
-export async function getSignals(): Promise<CampusSignal[]> {
-  const response = await api.get<CampusSignal[]>("/signals");
+export type SignalsListResponse = {
+  total: number;
+  page: number;
+  per_page: number;
+  results: CampusSignal[];
+};
+
+export async function getSignals(): Promise<SignalsListResponse> {
+  const response = await api.get<SignalsListResponse>("/signals");
   return response.data;
 }
 
