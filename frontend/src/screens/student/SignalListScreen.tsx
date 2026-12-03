@@ -13,10 +13,13 @@ import { Badge } from "../../components/Badge";
 import { getSignals } from "../../api/signals.api";
 import { CampusSignal } from "../../types/signal.types";
 import { StudentStackParamList } from "../../navigation/StudentNavigator";
+import { useAuth } from "../../hooks/useAuth";
 
 type Props = NativeStackScreenProps<StudentStackParamList, "SignalList">;
 
 export default function SignalListScreen({ navigation }: Props) {
+  const { user } = useAuth();
+
   const [signals, setSignals] = useState<CampusSignal[]>([]);
   const [loading, setLoading] = useState(true);
 
@@ -26,7 +29,11 @@ export default function SignalListScreen({ navigation }: Props) {
 
       const response = await getSignals();
 
-      setSignals(response.results);
+      const ownSignals = response.results.filter(
+        (signal) => signal.created_by === user?.id
+      );
+
+      setSignals(ownSignals);
     } catch (error) {
       console.log("SIGNALS ERROR:", error);
     } finally {
@@ -36,7 +43,7 @@ export default function SignalListScreen({ navigation }: Props) {
 
   useEffect(() => {
     loadSignals();
-  }, []);
+  }, [user?.id]);
 
   if (loading) {
     return (
@@ -48,7 +55,7 @@ export default function SignalListScreen({ navigation }: Props) {
         }}
       >
         <ActivityIndicator size="large" />
-        <Text>Loading signals...</Text>
+        <Text>Loading your signals...</Text>
       </View>
     );
   }
@@ -56,10 +63,7 @@ export default function SignalListScreen({ navigation }: Props) {
   return (
     <View style={{ flex: 1, padding: 16 }}>
       <View style={{ marginBottom: 16 }}>
-        <Button
-          title="Refresh Signals"
-          onPress={loadSignals}
-        />
+        <Button title="Refresh My Signals" onPress={loadSignals} />
       </View>
 
       <FlatList
@@ -99,26 +103,15 @@ export default function SignalListScreen({ navigation }: Props) {
                 marginBottom: 10,
               }}
             >
-              <Badge
-                label={item.status}
-                variant={item.status}
-              />
+              <Badge label={item.status} variant={item.status} />
 
               {item.priority ? (
-                <Badge
-                  label={item.priority}
-                  variant={item.priority}
-                />
+                <Badge label={item.priority} variant={item.priority} />
               ) : null}
             </View>
 
-            <Text>
-              Department: {item.department || "N/A"}
-            </Text>
-
-            <Text>
-              Location: {item.location_name || "N/A"}
-            </Text>
+            <Text>Department: {item.department || "N/A"}</Text>
+            <Text>Location: {item.location_name || "N/A"}</Text>
           </Pressable>
         )}
         ListEmptyComponent={
@@ -128,7 +121,7 @@ export default function SignalListScreen({ navigation }: Props) {
               textAlign: "center",
             }}
           >
-            No signals found.
+            You have not created any signals yet.
           </Text>
         }
       />
