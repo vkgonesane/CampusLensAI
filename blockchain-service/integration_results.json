@@ -1,0 +1,52 @@
+{
+    "experiment": "Live CampusLens Blockchain Integration",
+    "source_activity": {
+        "schema_version": 1,
+        "source": "campuslens",
+        "activity_id": 44,
+        "signal_id": 23,
+        "actor_id": 23,
+        "event": "signal_created",
+        "from_status": null,
+        "to_status": "submitted",
+        "note_hash": "1c186cb330d5f5a4a098699eaf8d2863959047f231ca233b53b3ec2872a512f0",
+        "metadata_hash": "8a3c61289e24d5e27240ab2a7751d91ecee02c8733bda829350dfce40df88459",
+        "created_at": "2026-12-03T07:16:10.190581+00:00"
+    },
+    "local_audit_record": {
+        "record_id": "campuslens-activity-44",
+        "signal_id": 23,
+        "event_type": "signal_created",
+        "payload": "{\"activity_id\":44,\"actor_id\":23,\"created_at\":\"2026-12-03T07:16:10.190581+00:00\",\"event\":\"signal_created\",\"from_status\":null,\"metadata_hash\":\"8a3c61289e24d5e27240ab2a7751d91ecee02c8733bda829350dfce40df88459\",\"note_hash\":\"1c186cb330d5f5a4a098699eaf8d2863959047f231ca233b53b3ec2872a512f0\",\"schema_version\":1,\"signal_id\":23,\"source\":\"campuslens\",\"to_status\":\"submitted\"}",
+        "data_hash": "0xf72c2e5e1fb33120c5ceac3711bd8f77d1be84a03a99abd4db6908398e616505",
+        "transaction_hash": "0x2c9a38ecaf7379df2f27a650f3382033578b0393f05d23c7e01b7d2c5f04c8dd",
+        "block_number": 95,
+        "gas_used": 97457,
+        "status": "confirmed",
+        "created_at": "2026-12-03 07:18:05",
+        "confirmed_at": "2026-12-03 07:18:05"
+    },
+    "on_chain_record": {
+        "record_id": "campuslens-activity-44",
+        "data_hash": "0xf72c2e5e1fb33120c5ceac3711bd8f77d1be84a03a99abd4db6908398e616505",
+        "timestamp": 1796282348,
+        "recorded_by": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+        "exists": true
+    },
+    "integrity_verification": {
+        "record_id": "campuslens-activity-44",
+        "exists": true,
+        "verified": true,
+        "tampering_detected": false,
+        "computed_hash": "0xf72c2e5e1fb33120c5ceac3711bd8f77d1be84a03a99abd4db6908398e616505"
+    },
+    "system_health": {
+        "status": "healthy",
+        "blockchain_connected": true,
+        "chain_id": 31337,
+        "contract_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "latest_block": 95,
+        "total_records": 94,
+        "pending_records": 0
+    }
+}

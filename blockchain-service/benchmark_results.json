@@ -1,0 +1,245 @@
+{
+    "network": "Local Hardhat Ethereum",
+    "sample_count": 30,
+    "successful_transactions": 30,
+    "recording_latency_ms": {
+        "samples": 30,
+        "minimum": 56.924,
+        "maximum": 124.695,
+        "mean": 83.803,
+        "median": 81.416,
+        "p95": 122.776,
+        "standard_deviation": 16.599
+    },
+    "verification_latency_ms": {
+        "samples": 30,
+        "minimum": 20.025,
+        "maximum": 58.337,
+        "mean": 40.181,
+        "median": 42.166,
+        "p95": 57.63,
+        "standard_deviation": 11.369
+    },
+    "gas_consumption": {
+        "samples": 30,
+        "minimum": 97445,
+        "maximum": 97457,
+        "mean": 97455,
+        "median": 97457.0,
+        "p95": 97457,
+        "standard_deviation": 4.472
+    },
+    "total_gas_used": 2923650,
+    "samples": [
+        {
+            "record_id": "benchmark-69dc69f525c64a5aafb321f3625f5505",
+            "recording_ms": 87.729600010789,
+            "verification_ms": 26.572999995551072,
+            "gas_used": 97457,
+            "transaction_hash": "0x347f227ae5e49d2be7236be38045dba489ba7fee8c7b88a78096054a240e86f5"
+        },
+        {
+            "record_id": "benchmark-ecc980f26fc04ccf9d8d89f9a1c17b0a",
+            "recording_ms": 96.99420000833925,
+            "verification_ms": 51.67869999422692,
+            "gas_used": 97457,
+            "transaction_hash": "0x70750cce972ff67790dafeb8c1bbc14909ffaa07c1f836b5f9ef204cff13bd78"
+        },
+        {
+            "record_id": "benchmark-fa6a0a71a5314715872c37f08091e3f0",
+            "recording_ms": 99.5796000061091,
+            "verification_ms": 43.16410000319593,
+            "gas_used": 97457,
+            "transaction_hash": "0x5c3442181f4e4dabb4534deb2bc14862a610d01220e421c975e8a121e8b64d04"
+        },
+        {
+            "record_id": "benchmark-2170b782351d4691a390a918370c821a",
+            "recording_ms": 79.48590000160038,
+            "verification_ms": 58.33709999569692,
+            "gas_used": 97457,
+            "transaction_hash": "0xc4d9c17fa01bbc0353f86a6fe3d14ba01949c2351479faad0c6586d0485f313f"
+        },
+        {
+            "record_id": "benchmark-eeb8cfae127249949722e19c1dd8d287",
+            "recording_ms": 122.77639999228995,
+            "verification_ms": 33.435500008636154,
+            "gas_used": 97457,
+            "transaction_hash": "0x696377f42fa611d650b78137e1d54d9adf08d4cf2d7eebec4aa4d94a1f8b9eb8"
+        },
+        {
+            "record_id": "benchmark-800a4be3a1d740299ad3e37f6269c93d",
+            "recording_ms": 57.20070000097621,
+            "verification_ms": 40.58890001033433,
+            "gas_used": 97457,
+            "transaction_hash": "0xf8ade62d9ebb1fa9412839e2e8b68a497c4e705bb73faf568531001e23888caf"
+        },
+        {
+            "record_id": "benchmark-626d46c1dca24aa5a498963eaffc87e1",
+            "recording_ms": 58.55560000054538,
+            "verification_ms": 57.62979999417439,
+            "gas_used": 97457,
+            "transaction_hash": "0x4a8c4e60c2f6f603275ec0c538888a94e6112d82a2c81157c903dabb19d52c92"
+        },
+        {
+            "record_id": "benchmark-fb6ed86d244c45c2a784160c6f69df02",
+            "recording_ms": 103.61030000785831,
+            "verification_ms": 36.12520000024233,
+            "gas_used": 97457,
+            "transaction_hash": "0x67cbeaae61d864f3ef3d757a017fd7eca0609189b99f5bf595f1db076947f608"
+        },
+        {
+            "record_id": "benchmark-62e41cba34cd4d5aab6f2c939a31a6f6",
+            "recording_ms": 104.67739999876358,
+            "verification_ms": 35.895400011213496,
+            "gas_used": 97457,
+            "transaction_hash": "0x0e402bfa1cdaab3a78017215737c72d3137d0cf681e7f16a7a538ccf09a867d4"
+        },
+        {
+            "record_id": "benchmark-ef8fffbd51a34c198af53f5b988a71d5",
+            "recording_ms": 79.24890000140294,
+            "verification_ms": 46.21169999882113,
+            "gas_used": 97457,
+            "transaction_hash": "0x82abd90b46883a331b4d3462481cb52bab36b96b5cf390e2f6a95364852bf8ca"
+        },
+        {
+            "record_id": "benchmark-05fb5ebeb8a14818b49c908e4cd7a5d9",
+            "recording_ms": 74.22619999852031,
+            "verification_ms": 21.01779999793507,
+            "gas_used": 97457,
+            "transaction_hash": "0xd80e52715c0ea4e0b273ef470b7b1975802e00e62d258a45bf7eb629731aab60"
+        },
+        {
+            "record_id": "benchmark-9f028ab27cc741f8875c52477913f40a",
+            "recording_ms": 79.74849999300204,
+            "verification_ms": 41.364300006534904,
+            "gas_used": 97445,
+            "transaction_hash": "0xa6e643f7d05af8707f6d6b5592ea5f1e5dd3637f683765a836b696cf6bef1db1"
+        },
+        {
+            "record_id": "benchmark-86bdda2702e04cf2b81aa94a2a43e601",
+            "recording_ms": 69.92680000257678,
+            "verification_ms": 38.23249999550171,
+            "gas_used": 97457,
+            "transaction_hash": "0xc52c88ecff836456c1443ad8f7621f190145222e757ef54e71db812ae0e3585c"
+        },
+        {
+            "record_id": "benchmark-8ae8f70126e04beabf62bc078e2996eb",
+            "recording_ms": 90.49370000138879,
+            "verification_ms": 46.45959999470506,
+            "gas_used": 97457,
+            "transaction_hash": "0x05c280234cd6ee45db8988cf16c5090c9c15bccf18f0ba19cf71e1eb1a21065c"
+        },
+        {
+            "record_id": "benchmark-7b81cd524f6e406d9780ec9495014a95",
+            "recording_ms": 77.01160000578966,
+            "verification_ms": 21.676899996236898,
+            "gas_used": 97445,
+            "transaction_hash": "0x67a41f150d64d6dc5869e6c1d4847ed229ee715e952ebad1d74c333d8192d7c6"
+        },
+        {
+            "record_id": "benchmark-60fbcb9dfd224ab49b45c73c5593fcb7",
+            "recording_ms": 71.09800000034738,
+            "verification_ms": 20.654399995692074,
+            "gas_used": 97457,
+            "transaction_hash": "0x9871157bc247637047427152cefd1ccf12b890322be58a20b290881dad5d9faa"
+        },
+        {
+            "record_id": "benchmark-ba1f52a43331403eb5ebb81dae9b7eb1",
+            "recording_ms": 87.58989999478217,
+            "verification_ms": 34.90539999620523,
+            "gas_used": 97457,
+            "transaction_hash": "0xceca4859a8401708bfd78907708715cd98382441abe65cd6b523239acc1e8c4e"
+        },
+        {
+            "record_id": "benchmark-20262039fb314127b8d0919f8cdfb36d",
+            "recording_ms": 81.30240000900812,
+            "verification_ms": 43.10700000496581,
+            "gas_used": 97457,
+            "transaction_hash": "0x3ce2ac4d69782deabce092b333548f1b6ff54924396651c574278c76a9633eea"
+        },
+        {
+            "record_id": "benchmark-f9ac44b3705b4a538da40f6777bfcf01",
+            "recording_ms": 86.54309999838006,
+            "verification_ms": 49.39040000317618,
+            "gas_used": 97457,
+            "transaction_hash": "0x3eb3f37c7219d8e503a1148e58d025270f5b955cf0f0397b46f8eee7256c195f"
+        },
+        {
+            "record_id": "benchmark-9e13c353007c4a809ae08bb4c84b0de1",
+            "recording_ms": 97.8082999936305,
+            "verification_ms": 55.58649999147747,
+            "gas_used": 97457,
+            "transaction_hash": "0xde0c46c959999044c4e01c062add2141fba7dd0ed1c1014fbe22b8b3620cc432"
+        },
+        {
+            "record_id": "benchmark-ace79bd188754584b996f11ab814ef54",
+            "recording_ms": 124.69480000436306,
+            "verification_ms": 42.968599998857826,
+            "gas_used": 97445,
+            "transaction_hash": "0x219192e24fd255e0fa31178c6771a3f95b1fd0c3902c8d5edbd9f45caa28e598"
+        },
+        {
+            "record_id": "benchmark-bd70bcda5e04428bb88fe84cba91d4b6",
+            "recording_ms": 90.4547999962233,
+            "verification_ms": 20.024600002216175,
+            "gas_used": 97457,
+            "transaction_hash": "0x12f36d078d4f234204ac2e52a37ad8bf1dea07ec28ea18eeb07a0d0bb4ed7522"
+        },
+        {
+            "record_id": "benchmark-e11fc3a27b74410f9a1f1296ce1b3ff5",
+            "recording_ms": 67.91009999869857,
+            "verification_ms": 36.257799991290085,
+            "gas_used": 97457,
+            "transaction_hash": "0x867fc9c2fdfb63427aa9e6a6a66506711ec3151c4b2e5e4dcb915aa73f72f021"
+        },
+        {
+            "record_id": "benchmark-ccd092044cc244249cabac10009a763f",
+            "recording_ms": 61.192299996037036,
+            "verification_ms": 53.697800001828,
+            "gas_used": 97445,
+            "transaction_hash": "0x5d98235e6a78d59ae310626995855daed8f0e19c3a167b8471de21c6dc8cff96"
+        },
+        {
+            "record_id": "benchmark-b25e4e759b98434ea126e67c40073bcb",
+            "recording_ms": 88.34390000265557,
+            "verification_ms": 49.04509999323636,
+            "gas_used": 97457,
+            "transaction_hash": "0xbf4ec54d121272890d416d8694f563c502a9bcd2461ff11d431dc73a6bb4707d"
+        },
+        {
+            "record_id": "benchmark-2ddfb011fa2c4098a4a52602ead7613c",
+            "recording_ms": 81.52859999972861,
+            "verification_ms": 43.481300002895296,
+            "gas_used": 97457,
+            "transaction_hash": "0x013eed30bfac34dd1112d19c1040e4e3ef4b5e3ed09f85a68ab9ca65fc8387f1"
+        },
+        {
+            "record_id": "benchmark-30b5c2b534aa4cdb9cf6c5e6c1e35dec",
+            "recording_ms": 83.11320000211708,
+            "verification_ms": 36.574999990989454,
+            "gas_used": 97457,
+            "transaction_hash": "0x34d021f0815aa94c9a79e5e92910a05e3fc266b44e16dfa9f05550031b4c437c"
+        },
+        {
+            "record_id": "benchmark-e07ad96026f340f29535551a81e73a7e",
+            "recording_ms": 76.29219999944326,
+            "verification_ms": 49.07249999814667,
+            "gas_used": 97445,
+            "transaction_hash": "0xfab92a7e7d2019dabff09661e3f16d8bac2a3de6b6356d89d4c96a2717ed314e"
+        },
+        {
+            "record_id": "benchmark-4e94c627e6b14c77b8a2093ee6e537e2",
+            "recording_ms": 56.92360000102781,
+            "verification_ms": 20.64609999069944,
+            "gas_used": 97457,
+            "transaction_hash": "0x9b1a18cff9d6fd50da1dca78f7bad62f3c333809881ebc0908af7719b9ea8357"
+        },
+        {
+            "record_id": "benchmark-4381157bb91c486e8fd6d653c6fa757d",
+            "recording_ms": 78.03779999085236,
+            "verification_ms": 51.631099995574914,
+            "gas_used": 97457,
+            "transaction_hash": "0x989e88de711e037726eab0f1a3b7612ffc24ba0a254c2ac95c93014cb7e05c6c"
+        }
+    ]
+}
